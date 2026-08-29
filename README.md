@@ -160,19 +160,4 @@ Reported improvements:
 - Scenario 2: 27% engineering effort reduction
 - Scenario 3: 40% engineering effort reduction
 
-## Citation
 
-```bibtex
-@article{ashiwal2025plcservicebus,
-  title={PLC-Service Bus: A Multiphase Framework for Lifecycle-Wide Decoupling of Industrial PLC Software},
-  author={Ashiwal, Virendra and Zoitl, Alois and Gutierrez, Antonio M.},
-  year={2025}
-}
-```
-
-## Author
-
-Virendra Ashiwal
-
-- ABB Corporate Research Germany
-- Johannes Kepler University Linz
