@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FBType Name="ProductTracing" Comment="Composite FB wrapping other FBs">
+	<Identification Standard="61499-2">
+	</Identification>
+	<VersionInfo Version="1.0" Author="DEVIASH" Date="2026-08-30">
+	</VersionInfo>
+	<CompilerInfo>
+	</CompilerInfo>
+	<InterfaceList>
+		<EventInputs>
+			<Event Name="INIT" Type="EInit" Comment="Initialization Request">
+				<With Var="Status"/>
+				<With Var="SS3_Status"/>
+				<With Var="SS4_Status"/>
+				<With Var="SS5_Status"/>
+			</Event>
+		</EventInputs>
+		<EventOutputs>
+			<Event Name="INITO" Type="EInit" Comment="Initialization Confirm">
+				<With Var="Update"/>
+			</Event>
+		</EventOutputs>
+		<InputVars>
+			<VarDeclaration Name="Status" Type="BOOL" Comment="Input event qualifier"/>
+			<VarDeclaration Name="SS3_Status" Type="WSTRING"/>
+			<VarDeclaration Name="SS4_Status" Type="WSTRING"/>
+			<VarDeclaration Name="SS5_Status" Type="WSTRING"/>
+		</InputVars>
+		<OutputVars>
+			<VarDeclaration Name="Update" Type="BOOL" Comment="Output event qualifier"/>
+		</OutputVars>
+	</InterfaceList>
+	<FBNetwork>
+	</FBNetwork>
+</FBType>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FBType Name="SS5a" Comment="Composite FB wrapping other FBs">
+	<Identification Standard="61499-2">
+	</Identification>
+	<VersionInfo Version="1.0" Author="DEVIASH" Date="2026-08-30">
+	</VersionInfo>
+	<CompilerInfo>
+	</CompilerInfo>
+	<InterfaceList>
+		<EventInputs>
+			<Event Name="INIT" Type="EInit" Comment="Initialization Request">
+			</Event>
+		</EventInputs>
+		<EventOutputs>
+			<Event Name="INITO" Type="EInit" Comment="Initialization Confirm">
+			</Event>
+		</EventOutputs>
+	</InterfaceList>
+	<FBNetwork>
+		<FB Name="SS5a_AirNozzle" Type="SS5a_AirNozzle" x="4800" y="2000">
+		</FB>
+		<FB Name="SS5a_Ejector" Type="SS5a_Ejector" x="2900" y="1700">
+		</FB>
+		<FB Name="SS5a_Camera" Type="SS5a_Camera" x="2900" y="900">
+		</FB>
+		<FB Name="SS5a_Raiser_n_Flipper" Type="SS5a_Raiser_n_Flipper" x="1300" y="1800">
+		</FB>
+		<EventConnections>
+			<Connection Source="SS5a_Ejector.START_AIR_NOZZLE" Destination="SS5a_AirNozzle.START" dx1="300"/>
+			<Connection Source="SS5a_Ejector.STOP_AIR_NOZZLE" Destination="SS5a_AirNozzle.STOP" dx1="300"/>
+			<Connection Source="SS5a_Ejector.FIXED" Destination="SS5a_Raiser_n_Flipper.FIXED" dx1="80" dx2="80" dy="-700"/>
+			<Connection Source="SS5a_Camera.CHECK_SPEED_DONE" Destination="SS5a_Ejector.CHECK_SPEED_DONE" dx1="80" dx2="80" dy="546.67"/>
+			<Connection Source="SS5a_Raiser_n_Flipper.FIX" Destination="SS5a_Ejector.FIX" dx1="93.33"/>
+			<Connection Source="SS5a_Raiser_n_Flipper.RELEASED" Destination="SS5a_Ejector.RELEASED" dx1="93.33"/>
+			<Connection Source="SS5a_Ejector.CHECK_SPEED" Destination="SS5a_Camera.CHECK_SPEED" dx1="80" dx2="80" dy="-500"/>
+			<Connection Source="INIT" Destination="SS5a_Raiser_n_Flipper.START_S5a" dx1="520"/>
+			<Connection Source="SS5a_AirNozzle.DONE" Destination="INITO" dx1="1973.33"/>
+		</EventConnections>
+	</FBNetwork>
+</FBType>

@@ -2,20 +2,192 @@
 <System Name="Scenario_2">
 	<VersionInfo Version="1.0" Author="DEVIASH" Date="2025-08-26">
 	</VersionInfo>
+	<CompilerInfo>
+	</CompilerInfo>
 	<Application Name="Scenario_2App_baseline">
 		<SubAppNetwork>
+			<FB Name="SS5_ps_Ejector" Type="SS5_ps_Ejector" x="4933.33" y="2600">
+				<Attribute Name="GroupName" Type="STRING" Value="S5_Quality"/>
+			</FB>
+			<FB Name="SS5b_ps_Camera" Type="SS5b_ps_Camera" x="226.67" y="0">
+				<Attribute Name="GroupName" Type="STRING" Value="S5b"/>
+			</FB>
+			<FB Name="SS5b_ps_Ejector" Type="SS5b_ps_Ejector" x="1526.67" y="400">
+				<Attribute Name="GroupName" Type="STRING" Value="S5b"/>
+			</FB>
+			<FB Name="SS5b_ps_Raiser_n_Flipper" Type="SS5b_ps_Raiser_n_Flipper" x="226.67" y="700">
+				<Attribute Name="GroupName" Type="STRING" Value="S5b"/>
+			</FB>
+			<Group Name="S5b" Comment="Label Quality Check" x="14873.33" y="1700" width="2926.67" height="2293.33" locked="false">
+			</Group>
+			<FB Name="SS3_ps_PnP" Type="SS3_ps_PnP" x="1853.33" y="1200">
+				<Parameter Name="ID_SUB_PLACE_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_BASE_FLIPPED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_NEXT_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_FLIP_BASE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S3_Capping_Station"/>
+			</FB>
+			<FB Name="SS3_ps_Flipper" Type="SS3_ps_Flipper" x="1753.33" y="200">
+				<Parameter Name="ID_SUB_FLIP_BASE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_BASE_FLIPPED" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S3_Capping_Station"/>
+			</FB>
+			<FB Name="SS3_ps_Lid_feeder" Type="SS3_ps_Lid_feeder" x="353.33" y="1300">
+				<Parameter Name="ID_SUB_FLIP_LIDS" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_MORE_LIDS" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_DONE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S3_Capping_Station"/>
+			</FB>
+			<FB Name="SS3_ps_Camera_Advance" Type="SS3_ps_Camera_Advance" x="253.33" y="100">
+				<Parameter Name="ID_SUB_NEXT_PROD" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_NEXT_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_LID_FEEDER_DONE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_FLIP_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_MORE_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_PLACE_LID" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S3_Capping_Station"/>
+			</FB>
+			<Group Name="S3_Capping_Station" Comment="Puting cap on the spinner" x="3300" y="1700" width="3146.67" height="2500" locked="false">
+			</Group>
+			<FB Name="SS5a_ps_AirNozzle" Type="SS5a_ps_AirNozzle" x="1580" y="100">
+				<Parameter Name="ID_SUB_START" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_STOP" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_DONE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S5a"/>
+			</FB>
+			<FB Name="SS5a_ps_Camera" Type="SS5a_ps_Camera" x="180" y="1400">
+				<Parameter Name="ID_SUB_CHECK_SPEED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_CHECK_SPEED_DONE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S5a"/>
+			</FB>
+			<FB Name="SS5a_ps_Ejector" Type="SS5a_ps_Ejector" x="180" y="0">
+				<Parameter Name="ID_SUB_FIX" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_RELEASED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_CHECK_SPEED_DONE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_S5a_DONE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_CHECK_SPEED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_FIXED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_START_AIR_NOZZLE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_STOP_AIR_NOZZLE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S5a"/>
+			</FB>
+			<FB Name="SS5a_ps_Raiser_n_Flipper" Type="SS5a_ps_Raiser_n_Flipper" x="1500" y="1200">
+				<Parameter Name="ID_SUB_START_S5a" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_FIXED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_FIX" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_RELEASED" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S5a"/>
+			</FB>
+			<Group Name="S5a" Comment="Speed Quality Check" x="8200" y="1600" width="3093.33" height="2633.33" locked="false">
+			</Group>
+			<FB Name="SS4_ps_Raiser_n_Flipper" Type="SS4_ps_Raiser_n_Flipper" x="160" y="0">
+				<Parameter Name="ID_SUB_NEXT_PRODUCT" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_PRINT_IS_DONE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_PRINT_LABEL" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_STEP_COMPLETED" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S4_Laser_Print"/>
+			</FB>
+			<FB Name="SS4_ps_Laser" Type="SS4_ps_Laser" x="1760" y="0">
+				<Parameter Name="ID_SUB_PRINT_LABEL" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_DONE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S4_Laser_Print"/>
+			</FB>
+			<Group Name="S4_Laser_Print" Comment="Printing label on spinner using Laser" x="11600" y="2100" width="3066.67" height="1226.67" locked="false">
+			</Group>
 		</SubAppNetwork>
 	</Application>
 	<Application Name="Scenario_2App_baseline_modified">
 		<SubAppNetwork>
-		</SubAppNetwork>
-	</Application>
-	<Application Name="Scenario_2App_PLC_Service_bus">
-		<SubAppNetwork>
-		</SubAppNetwork>
-	</Application>
-	<Application Name="Scenario_2App_PLC_Service_bus_modified">
-		<SubAppNetwork>
+			<FB Name="SS5_ps_Ejector" Type="SS5_ps_Ejector" x="5033.33" y="3100">
+				<Attribute Name="GroupName" Type="STRING" Value="S5_Quality"/>
+			</FB>
+			<FB Name="SS5b_ps_Camera" Type="SS5b_ps_Camera" x="226.67" y="0">
+				<Attribute Name="GroupName" Type="STRING" Value="S5b"/>
+			</FB>
+			<FB Name="SS5b_ps_Ejector" Type="SS5b_ps_Ejector" x="1526.67" y="400">
+				<Attribute Name="GroupName" Type="STRING" Value="S5b"/>
+			</FB>
+			<FB Name="SS5b_ps_Raiser_n_Flipper" Type="SS5b_ps_Raiser_n_Flipper" x="226.67" y="700">
+				<Attribute Name="GroupName" Type="STRING" Value="S5b"/>
+			</FB>
+			<Group Name="S5b" Comment="Label Quality Check" x="14973.33" y="2200" width="2926.67" height="2293.33" locked="false">
+			</Group>
+			<FB Name="SS3_ps_PnP" Type="SS3_ps_PnP" x="1853.33" y="1200">
+				<Parameter Name="ID_SUB_PLACE_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_BASE_FLIPPED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_NEXT_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_FLIP_BASE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S3_Capping_Station"/>
+			</FB>
+			<FB Name="SS3_ps_Flipper" Type="SS3_ps_Flipper" x="1753.33" y="200">
+				<Parameter Name="ID_SUB_FLIP_BASE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_BASE_FLIPPED" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S3_Capping_Station"/>
+			</FB>
+			<FB Name="SS3_ps_Lid_feeder" Type="SS3_ps_Lid_feeder" x="353.33" y="1300">
+				<Parameter Name="ID_SUB_FLIP_LIDS" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_MORE_LIDS" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_DONE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S3_Capping_Station"/>
+			</FB>
+			<FB Name="SS3_ps_Camera_Advance" Type="SS3_ps_Camera_Advance" x="253.33" y="100">
+				<Parameter Name="ID_SUB_NEXT_PROD" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_NEXT_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_LID_FEEDER_DONE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_FLIP_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_MORE_LID" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_PLACE_LID" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S3_Capping_Station"/>
+			</FB>
+			<Group Name="S3_Capping_Station" Comment="Puting cap on the spinner" x="3400" y="2200" width="3146.67" height="2500" locked="false">
+			</Group>
+			<FB Name="SS5a_ps_AirNozzle" Type="SS5a_ps_AirNozzle" x="1580" y="100">
+				<Parameter Name="ID_SUB_START" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_STOP" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_DONE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S5a"/>
+			</FB>
+			<FB Name="SS5a_ps_Camera" Type="SS5a_ps_Camera" x="180" y="1400">
+				<Parameter Name="ID_SUB_CHECK_SPEED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_CHECK_SPEED_DONE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S5a"/>
+			</FB>
+			<FB Name="SS5a_ps_Ejector" Type="SS5a_ps_Ejector" x="180" y="0">
+				<Parameter Name="ID_SUB_FIX" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_RELEASED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_CHECK_SPEED_DONE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_S5a_DONE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_CHECK_SPEED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_FIXED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_START_AIR_NOZZLE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_STOP_AIR_NOZZLE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S5a"/>
+			</FB>
+			<FB Name="SS5a_ps_Raiser_n_Flipper" Type="SS5a_ps_Raiser_n_Flipper" x="1500" y="1200">
+				<Parameter Name="ID_SUB_START_S5a" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_FIXED" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_FIX" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_RELEASED" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S5a"/>
+			</FB>
+			<Group Name="S5a" Comment="Speed Quality Check" x="8300" y="2100" width="3093.33" height="2633.33" locked="false">
+			</Group>
+			<FB Name="SS4_ps_Raiser_n_Flipper" Type="SS4_ps_Raiser_n_Flipper" x="160" y="0">
+				<Parameter Name="ID_SUB_NEXT_PRODUCT" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_SUB_PRINT_IS_DONE" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_PRINT_LABEL" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_STEP_COMPLETED" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S4_Laser_Print"/>
+			</FB>
+			<FB Name="SS4_ps_Laser" Type="SS4_ps_Laser" x="1760" y="0">
+				<Parameter Name="ID_SUB_PRINT_LABEL" Value="&quot;id&quot;"/>
+				<Parameter Name="ID_PUB_DONE" Value="&quot;id&quot;"/>
+				<Attribute Name="GroupName" Type="STRING" Value="S4_Laser_Print"/>
+			</FB>
+			<Group Name="S4_Laser_Print" Comment="Printing label on spinner using Laser" x="11700" y="2600" width="3066.67" height="1226.67" locked="false">
+			</Group>
+			<FB Name="ProductTracing" Type="ProductTracing" x="9600" y="5200">
+			</FB>
 		</SubAppNetwork>
 	</Application>
 </System>
