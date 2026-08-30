@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Request ID="1" Action="CREATE">
+  <FB Name="EMB_RES" Type="EMB_RES"/>
+</Request>
+EMB_RES;
+
+<Request ID="2" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ps_v1.START_S5]"
+              Destination="SS5_ps_v1.START_S5.ID"/>
+</Request>
+EMB_RES;
+<Request ID="3" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ps_v1.START_S5]"
+              Destination="SS5_ifb_Raiser_n_Flipper.START_S5.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="4" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Raiser_n_Flipper.CHECK_LABAL]"
+              Destination="SS5_ifb_Raiser_n_Flipper.CHECK_LABAL.ID"/>
+</Request>
+EMB_RES;
+<Request ID="5" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Raiser_n_Flipper.CHECK_LABAL]"
+              Destination="Camera.CHECK_LABEL.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="6" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, Camera.CHECK_LABEL_DONE]"
+              Destination="Camera.CHECK_LABEL_DONE.ID"/>
+</Request>
+EMB_RES;
+<Request ID="7" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, Camera.CHECK_LABEL_DONE]"
+              Destination="SS5_ifb_Raiser_n_Flipper.LABEL_CHECK_DONE.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="8" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Raiser_n_Flipper.FIX]"
+              Destination="SS5_ifb_Raiser_n_Flipper.FIX.ID"/>
+</Request>
+EMB_RES;
+<Request ID="9" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Raiser_n_Flipper.FIX]"
+              Destination="SS5_ifb_Ejector.FIX.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="10" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Ejector.FIXED]"
+              Destination="SS5_ifb_Ejector.FIXED.ID"/>
+</Request>
+EMB_RES;
+<Request ID="11" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Ejector.FIXED]"
+              Destination="SS5_ifb_Raiser_n_Flipper.FIXED.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="12" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Raiser_n_Flipper.RELEASED]"
+              Destination="SS5_ifb_Raiser_n_Flipper.RELEASED.ID"/>
+</Request>
+EMB_RES;
+<Request ID="13" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Raiser_n_Flipper.RELEASED]"
+              Destination="SS5_ifb_Ejector.RELEASED.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="14" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Ejector.CHECK_SPEED]"
+              Destination="SS5_ifb_Ejector.CHECK_SPEED.ID"/>
+</Request>
+EMB_RES;
+<Request ID="15" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Ejector.CHECK_SPEED]"
+              Destination="Camera.CHECK_SPEED.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="16" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, Camera.CHECK_SPEED_DONE]"
+              Destination="Camera.CHECK_SPEED_DONE.ID"/>
+</Request>
+EMB_RES;
+<Request ID="17" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, Camera.CHECK_SPEED_DONE]"
+              Destination="SS5_ifb_Ejector.CHECK_SPEED_DONE.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="18" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Ejector.START_AIR_NOZZLE]"
+              Destination="SS5_ifb_Ejector.START_AIR_NOZZLE.ID"/>
+</Request>
+EMB_RES;
+<Request ID="19" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Ejector.START_AIR_NOZZLE]"
+              Destination="SS5_ifb_AirNozzle.START.ID"/>
+</Request>
+EMB_RES;
+
+<Request ID="20" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Ejector.STOP_AIR_NOZZLE]"
+              Destination="SS5_ifb_Ejector.STOP_AIR_NOZZLE.ID"/>
+</Request>
+EMB_RES;
+<Request ID="21" Action="WRITE">
+  <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Ejector.STOP_AIR_NOZZLE]"
+              Destination="SS5_ifb_AirNozzle.STOP.ID"/>
+</Request>
+EMB_RES;

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Request ID="1" Action="CREATE">
-  <FB Name="EMB_RES" Type="EMB_RES"/>
-</Request>
-EMB_RES; <Request ID="2" Action="WRITE"><Connection Source="fbdk[].kafka[localhost:9092, SS5_ps_v1.START_S5]" Destination="SS5_ps_v1.START_S5.ID"/></Request>
-EMB_RES;<Request ID="3" Action="WRITE"><Connection Source="fbdk[].kafka[localhost:9092, SS5_ps_v1.START_S5]" Destination="SS5_ifb_Raiser_n_Flipper.START_S5.ID"/></Request>
-EMB_RES;<Request ID="4" Action="WRITE"><Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Raiser_n_Flipper.CHECK_LABEL]" Destination="SS5_ifb_Raiser_n_Flipper.CHECK_LABEL.ID"/>
-</Request>
-EMB_RES;<Request ID="5" Action="WRITE"> <Connection Source="fbdk[].kafka[localhost:9092, SS5_ifb_Raiser_n_Flipper.CHECK_LABEL]" Destination="Camera.CHECK_LABEL.ID"/></Request>
