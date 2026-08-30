@@ -60,7 +60,7 @@ Applications in the model:
 - `Scenario_3_PreApp`
 - `Scenario_3App`
 
-The evaluation reports engineering-effort reductions of 41% for Scenario 1, 27% for Scenario 2, and 40% for Scenario 3.
+The evaluation reports MIC (Modification Interaction Count) reductions of 41% for Scenario 1, 27% for Scenario 2, and 40% for Scenario 3 relative to the direct-connected reference implementation.
 
 ## Supporting Artifacts
 
