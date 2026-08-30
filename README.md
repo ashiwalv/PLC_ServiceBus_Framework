@@ -4,8 +4,6 @@ Research implementation of a PLC-Service Bus framework for IEC 61499-based indus
 
 The repository contains Eclipse 4diac system models, reusable function block types, evaluation scenarios, service metadata, choreography configuration, and figures used to study lifecycle-wide decoupling of PLC software. The framework separates reusable component behavior from application-specific connectivity through publish-subscribe communication.
 
-![Direct and publish-subscribe variants of Station 5](Figures/S5_PS.png)
-
 ## Repository Layout
 
 ```text
