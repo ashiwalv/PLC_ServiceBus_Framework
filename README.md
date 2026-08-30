@@ -154,10 +154,4 @@ File → Import → Existing Projects into Workspace
 
 Run the baseline and PLC-Service Bus variants of the scenarios and compare the architecture modifications.
 
-Reported improvements:
-
-- Scenario 1: 41% engineering effort reduction
-- Scenario 2: 27% engineering effort reduction
-- Scenario 3: 40% engineering effort reduction
-
 
